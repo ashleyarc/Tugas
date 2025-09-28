@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata</title>
+</head>
+<body>
+    <h2> Profil Pribadi </h2>
+        <table cellpadding="8" cellspacing="0" border="0">
+        <tr valign="top">
+            <td>
+                <div align="center">
+                    <h4> Foto Profil </h4>
+                    <img src="c:\Users\KATANA 15\AppData\Local\Packages\Microsoft.Windows.ShellExperienceHost_cw5n1h2txyewy\TempState\bio_compressed.jpg" width="185" height="250" />
+                </div>
+            </td>
+            <td width="24"></td>
+            <td>
+                <div align="center">
+                    <h4> Video Perkenalan </h4>
+                    <video controls width="185" height="250">
+                        <source src="c:\Users\KATANA 15\Downloads\perkenalan.mp4">
+                    </video>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <div class="section">
+        <h3> Tentang saya </h3>
+        <p> Halo! Saya adalah seorang pengembang web antusias dengan passion di bidang teknologi dan desain kreatif </p>
+    </div>
+    <div class="section">
+        <h3>Keterampilan</h3>
+        <div class="skills">
+        <table>
+            <tr>
+                <th>Keterampilan</th>
+                <th>Tingkat</th>
+            </tr>
+            <tr>
+                <td>HTML/CSS</td>
+                <td>Mahir</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Menengah</td></tr>
+            <tr>
+                <td>Python</td>
+                <td>Pemula</td>
+            </tr>
+        </table> 
+    </div>
+</div>
+    <h3> Hubungi Saya </h3>
+    <div class="form-group">
+        <label for="nama_id"> Nama: </label>
+        <input type="text" name="nama_input" id="nama_id" placeholder="Input Nama">
+    </div>
+    <div class="form-group">
+        <label for="email_id"> Email: </label>
+        <input type="email" name="'email_input" id="email_id" placeholder="Input Email">
+    </div>
+    <div class="form-group">
+        <label for="pesan_id"> Pesan: </label><br>
+        <textarea id="pesan_id" name="pesan_id" rows="5"></textarea>
+    </div>
+    <div class="form-actions">
+        <button type="submit" class="btn-submit"> Kirim Pesan </button>
+    </div>
+    <div class="section">
+        <h4> Media Sosial: </h4>
+        <div class="social">
+            <a href="#"> LinkedIn </a>
+            <a href="#"> GitHub </a>
+            <a href="#"> Twitter </a>
+        </div>
+    </div>
+</body>
+</html>
